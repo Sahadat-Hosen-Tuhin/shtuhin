@@ -5,6 +5,7 @@ import corptalkImage from '../assets/corptalk (1).webp';
 import s4Image from '../assets/s4.webp';
 import maisonBistroImage from '../assets/maisonbistro.webp';
 import developerStationImage from '../assets/ds25.webp';
+import zayraImage from '../assets/zayra-banner-image.webp';
 
 interface Project {
   number: string;
@@ -101,6 +102,33 @@ const projects: Project[] = [
   },
   {
     number: '04',
+    title: 'Zayra',
+    category: 'AI-FEATURED FASHION E-COMMERCE PLATFORM',
+    description:
+      'A full-stack fashion e-commerce platform with a React storefront and Express API. Includes landing, category, product, and collection experiences, public brand pages, and an admin dashboard for secure sign-in, profile management, product creation, inventory options, blog publishing, MongoDB records, and Cloudinary media uploads.',
+    githubUrl: 'https://github.com/Sahadat-Hosen-Tuhin/zayra',
+    image: zayraImage,
+    tech: [
+      'React',
+      'TypeScript',
+      'Vite',
+      'Tailwind CSS',
+      'React Router',
+      'Node.js',
+      'Express.js',
+      'MongoDB',
+      'Mongoose',
+      'JWT',
+      'Cloudinary',
+    ],
+    metrics: [
+      { label: 'PLATFORM', value: 'Fashion Commerce' },
+      { label: 'STOREFRONT', value: 'Products & Collections' },
+      { label: 'MANAGEMENT', value: 'Admin & Media' },
+    ],
+  },
+  {
+    number: '05',
     title: 'Developer Station 25',
     category: 'DIGITAL DEVELOPMENT PLATFORM',
     description:
