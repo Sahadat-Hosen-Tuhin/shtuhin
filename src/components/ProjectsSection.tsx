@@ -107,6 +107,7 @@ const projects: Project[] = [
     description:
       'A full-stack fashion e-commerce platform with a React storefront and Express API. Includes landing, category, product, and collection experiences, public brand pages, and an admin dashboard for secure sign-in, profile management, product creation, inventory options, blog publishing, MongoDB records, and Cloudinary media uploads.',
     githubUrl: 'https://github.com/Sahadat-Hosen-Tuhin/zayra',
+    liveUrl: 'https://zayra-iota.vercel.app',
     image: zayraImage,
     tech: [
       'React',
