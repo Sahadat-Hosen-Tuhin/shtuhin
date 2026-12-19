@@ -189,7 +189,7 @@ export const HeroSection: React.FC = () => {
                 className="text-[10px] sm:text-[11px] md:text-xs font-normal tracking-[0.28em] uppercase text-[#C4B29E]"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                Software Engineer <span className="text-[#8C6D4F] mx-1">•</span> Full Stack Developer <span className="text-[#8C6D4F] mx-1">•</span> SOFTWARE ARCHITECT
+                WEB DEVELOPMENT <span className="text-[#8C6D4F] mx-1">•</span> CUSTOM SOFTWARE <span className="text-[#8C6D4F] mx-1">•</span> AI AUTOMATION
               </p>
             </motion.div>
 
@@ -200,9 +200,9 @@ export const HeroSection: React.FC = () => {
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
               <p>
-                I turn bold ideas into interactive, dynamic, and visually engaging web &amp; mobile experiences.
+                I help businesses work smarter, grow faster, and stay ahead
                 <br />
-                Where frontend elegance meets robust full-stack engineering.
+                with technology that delivers results.
               </p>
             </motion.div>
 
