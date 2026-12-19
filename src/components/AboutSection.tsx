@@ -134,7 +134,13 @@ export const AboutSection: React.FC = () => {
               className="text-xs sm:text-sm md:text-[14.5px] font-light text-[#B3A497] leading-[1.85] tracking-wide mb-10 max-w-xl"
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
-              I'm <span className="text-[#F3DBB3] font-medium">SH Tuhin</span>, a passionate Full Stack Developer specializing in the MERN Stack and Next.js. Currently pursuing a BSc in Computer Science & Engineering at Daffodil International University, I enjoy building responsive, user-friendly, and functional web applications. Alongside web development, I have an interest in Python and Data Analysis, exploring ways to turn ideas and data into meaningful solutions. I'm always eager to improve my skills, explore new technologies, and create impactful digital experiences.
+              I'm <span className="text-[#F3DBB3] font-medium">SH Tuhin</span>, a Software Engineer passionate about building modern web applications, custom software, and technology-driven business solutions.
+              <br /><br />
+              With a background in Computer Science &amp; Engineering from Daffodil International University, I work with technologies such as React, Next.js, TypeScript, Node.js, Express.js, MongoDB, and PostgreSQL to develop scalable, responsive, and user-friendly applications.
+              <br /><br />
+              My expertise includes full-stack web development, REST APIs, database design, authentication, real-time communication, WebRTC, and software architecture. I'm also exploring business process automation, AI-powered solutions, Python, and data analysis.
+              <br /><br />
+              I enjoy solving real-world problems through technology, transforming ideas into practical solutions, and continuously improving my engineering skills.
             </motion.p>
 
             {/* Concise 4-Item Achievement Metrics Grid */}
