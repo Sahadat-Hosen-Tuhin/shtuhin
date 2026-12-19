@@ -1,0 +1,37 @@
+# SH Tuhin
+
+> SH Tuhin is a software engineer and full-stack developer who builds web applications, custom software, and real-time digital products. His portfolio spans frontend and backend engineering, system architecture, and data analysis interests.
+
+## Profile
+
+- Education: BSc in Computer Science & Engineering at Daffodil International University, 2022–2026.
+- Background: Full-stack development with MERN and Next.js, alongside Python and data analysis interests.
+- Frontend: React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Zustand, and Framer Motion.
+- Backend and systems: Node.js, Express.js, REST APIs, Socket.IO, WebRTC, authentication, authorization, and software architecture.
+- Data and infrastructure: MongoDB, PostgreSQL, MySQL, Redis, Firebase, Cloudinary, Docker, Nginx, and CI/CD.
+- Services highlighted on the portfolio: web development, custom software, and AI automation.
+- Custom management software: project dashboards show ERP/CRM-adjacent workflows across customer enquiries, employee and staff administration, orders, inventory, reservations, and analytics; the portfolio does not claim a standalone ERP or CRM product.
+
+## Selected projects
+
+- [CorpTalk](https://corp-talk-lake.vercel.app/): full-stack communication workspace with real-time messaging, group conversations, voice and video calls, scheduled meetings, screen sharing, and AI-powered communication tools. Technologies include Socket.IO, WebRTC, and LiveKit.
+- [S4 Style & Journeys](https://s4-coral.vercel.app/): commerce and travel platform for fashion products, tour packages, and Hajj & Umrah services, with order processing and an administrative dashboard.
+- [Maison Bistro](https://maisonbistro.vercel.app/): restaurant management platform covering menus, orders, reservations, billing, inventory, staff, finances, and analytics.
+- [Zayra](https://zayra-iota.vercel.app/): fashion e-commerce storefront with product and collection experiences and an admin dashboard for products, inventory, and blog publishing.
+- [Developer Station 25](https://developerstation25.com/): website providing a dedicated digital presence for Developer Station 25.
+
+## Website
+
+The portfolio is a single-page site. Its sections are About (`#about`), Projects (`#work`), Skills (`#skills`), Experience (`#experience`), and Contact (`#contact`).
+
+- [Portfolio homepage](https://shtuhin.vercel.app/)
+- [XML sitemap](https://shtuhin.vercel.app/sitemap.xml)
+- [Robots policy](https://shtuhin.vercel.app/robots.txt)
+
+## Contact
+
+- Email: [shtuhin272001@gmail.com](mailto:shtuhin272001@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/shtuhin272001/)
+- [GitHub](https://github.com/Sahadat-Hosen-Tuhin)
+- [Facebook](https://www.facebook.com/SH.Tuhin4)
+- [Reddit](https://www.reddit.com/user/shtuhin/)

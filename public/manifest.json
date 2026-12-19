@@ -1,0 +1,16 @@
+{
+  "name": "SH Tuhin | Full Stack Developer",
+  "short_name": "SH Tuhin",
+  "description": "Portfolio of SH Tuhin, a software engineer and full-stack developer building web applications, custom software, and real-time digital products.",
+  "theme_color": "#000000",
+  "background_color": "#000000",
+  "start_url": "/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
