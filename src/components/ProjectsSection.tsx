@@ -6,6 +6,7 @@ import s4Image from '../assets/s4.webp';
 import maisonBistroImage from '../assets/maisonbistro.webp';
 import developerStationImage from '../assets/ds25.webp';
 import zayraImage from '../assets/zayra-banner-image.webp';
+import estateFlow from '../assets/estateFlow.webp';
 
 interface Project {
   number: string;
@@ -128,8 +129,33 @@ const projects: Project[] = [
       { label: 'MANAGEMENT', value: 'Admin & Media' },
     ],
   },
+    {
+  number: '05',
+  title: 'EstateFlow',
+  category: 'REAL ESTATE MANAGEMENT PLATFORM',
+  description:
+    'A modern Real Estate CRM and property management platform designed to simplify property listings, manage customer inquiries, track leads, organize agent workflows, and streamline real estate business operations through an intuitive dashboard.',
+  githubUrl: 'YOUR_GITHUB_REPOSITORY_URL',
+  liveUrl: '',
+  image: estateFlow,
+  tech: [
+    'Next.js',
+    'TypeScript',
+    'React',
+    'Tailwind CSS',
+    'Shadcn UI',
+    'Recharts',
+    'Lucide React',
+    'MongoDB',
+  ],
+  metrics: [
+    { label: 'PROJECT', value: 'EstateFlow' },
+    { label: 'PLATFORM', value: 'Real Estate CRM' },
+    { label: 'EXPERIENCE', value: 'Property & Lead Management' },
+  ],
+},
   {
-    number: '05',
+    number: '06',
     title: 'Developer Station 25',
     category: 'DIGITAL DEVELOPMENT PLATFORM',
     description:
@@ -153,6 +179,7 @@ const projects: Project[] = [
       { label: 'EXPERIENCE', value: 'Web Development' },
     ],
   },
+
 ];
 
 export const ProjectsSection: React.FC = () => {
