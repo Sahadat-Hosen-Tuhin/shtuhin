@@ -1,6 +1,7 @@
 // src/components/ContactSection.tsx
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
+import { SiteFooter } from './SiteFooter';
 
 export const ContactSection: React.FC = () => {
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
@@ -12,9 +13,10 @@ export const ContactSection: React.FC = () => {
   };
 
   return (
-    <footer
+    <>
+    <section
       id="contact"
-      className="relative w-full bg-black text-[#E8DFD8] font-sans selection:bg-[#cbb59d] selection:text-black pt-16 pb-16 px-6 sm:px-12 lg:px-20 overflow-hidden"
+      className="relative w-full overflow-hidden bg-black px-6 pt-16 font-sans text-[#E8DFD8] selection:bg-[#cbb59d] selection:text-black sm:px-12 lg:px-20"
     >
       <div className="max-w-7xl mx-auto w-full relative z-10">
         
@@ -237,62 +239,10 @@ export const ContactSection: React.FC = () => {
 
         </div>
 
-        <div className="mt-16 border-t border-[#8C6D4F]/25 pt-8">
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-[1fr_auto_1fr] md:items-center">
-            <div className="text-center md:text-left">
-              <a
-                href="#"
-                className="text-xs font-semibold tracking-[0.3em] uppercase text-[#EAD8C7] hover:text-[#D4AF37] transition-colors"
-                style={{ fontFamily: "'Montserrat', sans-serif" }}
-              >
-                SH Tuhin
-              </a>
-              <p className="mt-2 text-[10px] tracking-wide text-[#8C7A69]">
-                Software Engineer • Full Stack Developer • Software Architect
-              </p>
-            </div>
-
-            <nav
-              aria-label="Footer navigation"
-              className="flex flex-wrap justify-center gap-x-6 gap-y-3 text-[10px] tracking-[0.18em] uppercase text-[#A8988B]"
-              style={{ fontFamily: "'Montserrat', sans-serif" }}
-            >
-              {/* <a href="#about" className="hover:text-[#D4AF37] transition-colors">About</a>
-              <a href="#work" className="hover:text-[#D4AF37] transition-colors">Projects</a>
-              <a href="#skills" className="hover:text-[#D4AF37] transition-colors">Skills</a>
-              <a href="#experience" className="hover:text-[#D4AF37] transition-colors">Experience</a>
-              <a href="#contact" className="hover:text-[#D4AF37] transition-colors">Contact</a> */}
-            </nav>
-
-            <div className="flex justify-center gap-5 text-[10px] tracking-[0.16em] uppercase md:justify-end">
-              <a
-                href="https://www.linkedin.com/in/shtuhin272001/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[#A8988B] hover:text-[#D4AF37] transition-colors"
-              >
-                LinkedIn ↗
-              </a>
-              <a
-                href="https://github.com/Sahadat-Hosen-Tuhin"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[#A8988B] hover:text-[#D4AF37] transition-colors"
-              >
-                GitHub ↗
-              </a>
-            </div>
-          </div>
-
-          <div className="mt-8 border-t border-[#8C6D4F]/15 pt-5 text-center">
-            <p className="text-[10px] text-[#8C7A69]">
-              © {new Date().getFullYear()} SH Tuhin. All rights reserved.
-            </p>
-          </div>
-        </div>
-
       </div>
-    </footer>
+    </section>
+    <SiteFooter />
+    </>
   );
 };
 

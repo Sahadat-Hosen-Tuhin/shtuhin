@@ -1,186 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import ScrollStack, { ScrollStackItem } from './ScrollStack';
-import corptalkImage from '../assets/corptalk (1).webp';
-import s4Image from '../assets/s4.webp';
-import maisonBistroImage from '../assets/maisonbistro.webp';
-import developerStationImage from '../assets/ds25.webp';
-import zayraImage from '../assets/zayra-banner-image.webp';
-import estateFlow from '../assets/estateFlow.webp';
-
-interface Project {
-  number: string;
-  title: string;
-  category: string;
-  description: string;
-  githubUrl: string;
-  liveUrl?: string;
-  image?: string;
-  tech: string[];
-  metrics: { label: string; value: string }[];
-}
-
-
-const projects: Project[] = [
-  {
-    number: '01',
-    title: 'CorpTalk',
-    category: 'REAL-TIME COMMUNICATION & COLLABORATION PLATFORM',
-    description:
-      'A full-stack communication workspace featuring real-time messaging, group conversations, voice and video calling, scheduled meetings, screen sharing, and AI-powered communication tools. Designed with comprehensive user management, secure authentication, media sharing, and collaborative features.',
-    githubUrl: 'https://github.com/Sahadat-Hosen-Tuhin/CorpTalk',
-    liveUrl: 'https://corp-talk-lake.vercel.app/',
-    image: corptalkImage,
-    tech: [
-      'React',
-      'TypeScript',
-      'Node.js',
-      'Express.js',
-      'MongoDB',
-      'Socket.IO',
-      'WebRTC',
-      'LiveKit',
-      'Cloudinary',
-      'Firebase',
-      'Tailwind CSS',
-    ],
-    metrics: [
-      { label: 'PLATFORM', value: 'Team Communication' },
-      { label: 'MESSAGING', value: '1:1 & Group Chat' },
-      { label: 'COMMUNICATION', value: 'Voice & Video Calls' },
-    ],
-  },
-  {
-    number: '02',
-    title: 'S4 Style & Journeys',
-    category: 'E-COMMERCE & TRAVEL MANAGEMENT PLATFORM',
-    description:
-      'A full-stack commerce and travel platform combining fashion products, curated tour packages, and Hajj & Umrah services. Features dynamic product catalogs, package management, customer enquiries, order processing, payment verification, employee management, and a role-based administrative dashboard.',
-    githubUrl: 'https://github.com/Sahadat-Hosen-Tuhin/s4',
-    liveUrl: 'https://s4-coral.vercel.app/',
-    image: s4Image,
-    tech: [
-      'React',
-      'JavaScript',
-      'Node.js',
-      'Express.js',
-      'MongoDB',
-      'Mongoose',
-      'JWT Authentication',
-      'Cloudinary',
-      'Tailwind CSS',
-    ],
-    metrics: [
-      { label: 'PLATFORM', value: 'Commerce & Travel' },
-      { label: 'MANAGEMENT', value: 'Products & Packages' },
-      { label: 'OPERATIONS', value: 'Orders & Sales' },
-    ],
-  },
-  {
-    number: '03',
-    title: 'Maison Bistro',
-    category: 'FULL-STACK RESTAURANT MANAGEMENT SYSTEM',
-    description:
-      'A comprehensive restaurant management platform designed to streamline restaurant operations through centralized management. Features role-based dashboards, menu management, order processing, table reservations, billing, inventory control, staff administration, financial tracking, and business analytics.',
-    githubUrl: 'https://github.com/Sahadat-Hosen-Tuhin/maisonbistro',
-    liveUrl: 'https://maisonbistro.vercel.app/',
-    image: maisonBistroImage,
-    tech: [
-      'React',
-      'JavaScript',
-      'Node.js',
-      'Express.js',
-      'MongoDB',
-      'Mongoose',
-      'JWT Authentication',
-      'REST APIs',
-    ],
-    metrics: [
-      { label: 'PLATFORM', value: 'Restaurant Operations' },
-      { label: 'MANAGEMENT', value: 'Multi-Role Dashboard' },
-      { label: 'OPERATIONS', value: 'Orders & Inventory' },
-    ],
-  },
-  {
-    number: '04',
-    title: 'Zayra',
-    category: 'AI-FEATURED FASHION E-COMMERCE PLATFORM',
-    description:
-      'A full-stack fashion e-commerce platform with a React storefront and Express API. Includes landing, category, product, and collection experiences, public brand pages, and an admin dashboard for secure sign-in, profile management, product creation, inventory options, blog publishing, MongoDB records, and Cloudinary media uploads.',
-    githubUrl: 'https://github.com/Sahadat-Hosen-Tuhin/zayra',
-    liveUrl: 'https://zayra-iota.vercel.app',
-    image: zayraImage,
-    tech: [
-      'React',
-      'TypeScript',
-      'Vite',
-      'Tailwind CSS',
-      'React Router',
-      'Node.js',
-      'Express.js',
-      'MongoDB',
-      'Mongoose',
-      'JWT',
-      'Cloudinary',
-    ],
-    metrics: [
-      { label: 'PLATFORM', value: 'Fashion Commerce' },
-      { label: 'STOREFRONT', value: 'Products & Collections' },
-      { label: 'MANAGEMENT', value: 'Admin & Media' },
-    ],
-  },
-    {
-  number: '05',
-  title: 'EstateFlow',
-  category: 'REAL ESTATE MANAGEMENT PLATFORM',
-  description:
-    'A modern Real Estate CRM and property management platform designed to simplify property listings, manage customer inquiries, track leads, organize agent workflows, and streamline real estate business operations through an intuitive dashboard.',
-  githubUrl: 'YOUR_GITHUB_REPOSITORY_URL',
-  liveUrl: '',
-  image: estateFlow,
-  tech: [
-    'Next.js',
-    'TypeScript',
-    'React',
-    'Tailwind CSS',
-    'Shadcn UI',
-    'Recharts',
-    'Lucide React',
-    'MongoDB',
-  ],
-  metrics: [
-    { label: 'PROJECT', value: 'EstateFlow' },
-    { label: 'PLATFORM', value: 'Real Estate CRM' },
-    { label: 'EXPERIENCE', value: 'Property & Lead Management' },
-  ],
-},
-  {
-    number: '06',
-    title: 'Developer Station 25',
-    category: 'DIGITAL DEVELOPMENT PLATFORM',
-    description:
-      'A deployed web project built to establish a dedicated digital presence for Developer Station 25, showcasing its identity through a dedicated website experience.',
-    githubUrl: 'https://github.com/Sahadat-Hosen-Tuhin/developerstation25',
-    liveUrl: 'https://developerstation25.com/',
-    image: developerStationImage,
-    tech: [
-      'React',
-      'JavaScript',
-      'Node.js',
-      'Express.js',
-      'MongoDB',
-      'Mongoose',
-      'JWT Authentication',
-      'REST APIs',
-    ],
-    metrics: [
-      { label: 'PROJECT', value: 'Developer Station 25' },
-      { label: 'PLATFORM', value: 'Live Website' },
-      { label: 'EXPERIENCE', value: 'Web Development' },
-    ],
-  },
-
-];
+import { projects } from '../data/projects';
 
 export const ProjectsSection: React.FC = () => {
   return (
@@ -231,12 +53,21 @@ export const ProjectsSection: React.FC = () => {
             </span>
           </h2>
 
-          <p
-            className="text-xs sm:text-sm font-light text-[#A8988B] max-w-sm mt-4 md:mt-0 leading-relaxed"
-            style={{ fontFamily: "'Montserrat', sans-serif" }}
-          >
-            Scroll down to unfold the system architecture cards. Each project is crafted with high-performance code and motion design.
-          </p>
+          <div className="mt-4 flex flex-col gap-4 md:mt-0 md:items-end">
+            <p
+              className="text-xs sm:text-sm font-light text-[#A8988B] max-w-sm leading-relaxed"
+              style={{ fontFamily: "'Montserrat', sans-serif" }}
+            >
+              Scroll down to unfold the system architecture cards. Each project is crafted with high-performance code and motion design.
+            </p>
+            <Link
+              to="/projects"
+              className="inline-flex items-center gap-2 text-[10px] font-medium tracking-[0.2em] uppercase text-[#D4AF37] transition-colors hover:text-[#F7E7C4]"
+              style={{ fontFamily: "'Montserrat', sans-serif" }}
+            >
+              VIEW ALL PROJECTS <span aria-hidden="true">↗</span>
+            </Link>
+          </div>
         </motion.div>
 
         {/* React Bits Stacking Deck */}
@@ -352,16 +183,18 @@ export const ProjectsSection: React.FC = () => {
                     </div>
 
                     <div className="flex flex-col sm:flex-row gap-3 pt-2">
-                      <a
-                        href={project.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex-1 inline-flex items-center justify-center space-x-2 px-4 py-3 border border-[#8C6D4F] bg-[#16120E] hover:border-[#D4AF37] hover:bg-[#D4AF37] text-[#EAD8C7] hover:text-black text-[11px] font-medium tracking-[0.2em] uppercase transition-all duration-300 shadow-[0_0_20px_rgba(212,175,55,0.1)]"
-                        style={{ fontFamily: "'Montserrat', sans-serif" }}
-                      >
-                        <span>SOURCE CODE</span>
-                        <span className="text-xs">↗</span>
-                      </a>
+                      {project.githubUrl && (
+                        <a
+                          href={project.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex-1 inline-flex items-center justify-center space-x-2 px-4 py-3 border border-[#8C6D4F] bg-[#16120E] hover:border-[#D4AF37] hover:bg-[#D4AF37] text-[#EAD8C7] hover:text-black text-[11px] font-medium tracking-[0.2em] uppercase transition-all duration-300 shadow-[0_0_20px_rgba(212,175,55,0.1)]"
+                          style={{ fontFamily: "'Montserrat', sans-serif" }}
+                        >
+                          <span>SOURCE CODE</span>
+                          <span className="text-xs">↗</span>
+                        </a>
+                      )}
 
                       {project.liveUrl && (
                         <a

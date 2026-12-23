@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import type { Variants } from 'framer-motion';
+import { Link } from 'react-router-dom';
+import { SiteHeader } from './SiteHeader';
 import resumePdf from '../assets/SH-Tuhin-Resume.pdf';
 
 const containerVariants: Variants = {
@@ -27,13 +29,7 @@ const fadeUpVariants: Variants = {
   },
 };
 
-const navItems = [
-  { name: 'ABOUT', href: '#about' },
-  { name: 'PROJECTS', href: '#work' },
-  { name: 'SKILLS', href: '#skills' },
-  { name: 'EXPERIENCE', href: '#experience' },
-  { name: 'CONTACT', href: '#contact' },
-];
+const MotionLink = motion.create(Link);
 
 export const HeroSection: React.FC = () => {
   const [cursorPos, setCursorPos] = useState({ x: -100, y: -100 });
@@ -81,74 +77,7 @@ export const HeroSection: React.FC = () => {
       {/* ================= 4. CONTENT LAYER ================= */}
       <div className="relative z-10 flex min-h-[100svh] w-full flex-col justify-between px-5 pt-5 pb-7 pointer-events-none sm:px-12 sm:pt-6 sm:pb-8 lg:px-16">
         
-        {/* Navigation Bar */}
-        <header className="relative flex items-center justify-between w-full pointer-events-auto">
-          <a
-            href="#"
-            onMouseEnter={() => setIsHovered(true)}
-            onMouseLeave={() => setIsHovered(false)}
-            className="text-xs sm:text-sm font-semibold tracking-[0.35em] uppercase text-[#EAD8C7] hover:opacity-75 transition-opacity"
-            style={{ fontFamily: "'Montserrat', sans-serif" }}
-          >
-            SH Tuhin
-          </a>
-
-          {/* Navigation Links */}
-          <nav
-            className="hidden lg:flex items-center space-x-8 lg:space-x-10 text-[11px] tracking-[0.28em] font-light uppercase text-[#C4B5A5] absolute left-1/2 -translate-x-1/2"
-            style={{ fontFamily: "'Montserrat', sans-serif" }}
-          >
-            {navItems.map((item) => (
-              <a
-                key={item.name}
-                href={item.href}
-                onMouseEnter={() => setIsHovered(true)}
-                onMouseLeave={() => setIsHovered(false)}
-                className="relative group py-1 transition-colors duration-300 hover:text-[#FFF5EB]"
-              >
-                {item.name}
-                <span className="absolute bottom-0 left-0 w-0 h-[1px] bg-[#D4AF37]/50 transition-all duration-300 group-hover:w-full" />
-              </a>
-            ))}
-          </nav>
-
-          {/* Right Actions: LinkedIn + Let's Talk */}
-          <div className="flex items-center space-x-2.5 sm:space-x-3 ml-auto md:ml-0">
-            {/* LinkedIn Icon Link */}
-            <a
-              href="https://www.linkedin.com/in/shtuhin272001/"
-              target="_blank"
-              rel="noopener noreferrer"
-              onMouseEnter={() => setIsHovered(true)}
-              onMouseLeave={() => setIsHovered(false)}
-              className="group flex h-10 w-10 items-center justify-center rounded-sm border border-[#8C6D4F]/50 hover:border-[#D4AF37] text-[#EAD8C7] hover:text-[#FFF5EB] transition-all duration-300 backdrop-blur-sm shadow-[0_0_15px_rgba(212,175,55,0.08)]"
-              title="SH Tuhin on LinkedIn"
-              aria-label="SH Tuhin on LinkedIn"
-            >
-              <svg
-                className="w-3.5 h-3.5 fill-current transition-transform duration-300 group-hover:scale-110"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM3.55 9h3.57v11.452H3.55z" />
-              </svg>
-            </a>
-
-            {/* Let's Talk Button */}
-            <a
-              href="#contact"
-              onMouseEnter={() => setIsHovered(true)}
-              onMouseLeave={() => setIsHovered(false)}
-              className="group flex min-h-10 items-center space-x-2 text-[10px] sm:text-[11px] tracking-[0.18em] sm:tracking-[0.24em] font-light uppercase py-2 px-3 sm:px-4 border border-[#8C6D4F]/50 hover:border-[#D4AF37] text-[#EAD8C7] transition-all duration-300 backdrop-blur-sm"
-              style={{ fontFamily: "'Montserrat', sans-serif" }}
-            >
-              <span>LET&apos;S TALK</span>
-              <span className="transform transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 text-xs">
-                ↗
-              </span>
-            </a>
-          </div>
-        </header>
+        <SiteHeader onHoverChange={setIsHovered} />
 
         {/* Main Hero Row */}
         <div className="relative my-auto flex w-full flex-col items-start justify-between py-12 md:flex-row md:items-center md:py-4">
@@ -213,8 +142,8 @@ export const HeroSection: React.FC = () => {
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
               {/* Explore My Work CTA */}
-              <motion.a
-                href="#work"
+              <MotionLink
+                to="/projects"
                 onMouseEnter={() => setIsHovered(true)}
                 onMouseLeave={() => setIsHovered(false)}
                 whileHover={{ scale: 1.02 }}
@@ -225,7 +154,7 @@ export const HeroSection: React.FC = () => {
                 <span className="transform transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 text-xs">
                   ↗
                 </span>
-              </motion.a>
+              </MotionLink>
 
               {/* Resume Download */}
               <motion.a

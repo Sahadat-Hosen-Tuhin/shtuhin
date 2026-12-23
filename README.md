@@ -6,7 +6,7 @@ A cinematic personal portfolio showcasing Tuhin's background, projects, skills, 
 
 - **Hero** - Full-screen introduction with responsive navigation and a custom banner image.
 - **About** - Biography, education, highlights, and an interactive portrait card.
-- **Projects** - Scroll-based showcase of CampusCart, Talkora, Maison Bistro, and Agency Website.
+- **Projects** - Scroll-based homepage showcase and a dedicated `/projects` archive with six projects.
 - **Skills** - Technical skills grouped by category.
 - **Experience** - Animated education and experience timeline.
 - **Contact** - Email and social links with a contact form interface.
@@ -16,6 +16,7 @@ A cinematic personal portfolio showcasing Tuhin's background, projects, skills, 
 | Area | Technology |
 | --- | --- |
 | UI | React 19, TypeScript |
+| Routing | React Router |
 | Build | Vite 8 |
 | Styling | Tailwind CSS 4 |
 | Animation | Framer Motion |
@@ -53,10 +54,12 @@ npm run lint
 
 - **Hero banner:** Replace the image in `public/videos/` and keep its filename in sync with the image source in `src/components/HeroSection.tsx`.
 - **About portrait:** Replace the image imported by `src/components/AboutSection.tsx`. Adjust the image's `object-position` utility if the crop needs repositioning.
-- **Projects:** Edit the `projects` array in `src/components/ProjectsSection.tsx`. The repository and demo URLs currently use placeholders; update them before publishing.
+- **Projects:** Edit the shared project list in `src/data/projects.ts`; update repository and demo URLs before publishing.
 - **Skills:** Edit the skill groups in `src/components/SkillsSection.tsx`.
 - **Experience:** Edit the timeline entries in `src/components/ExperienceSection.tsx`.
 - **Contact details:** Update the email and social URLs in `src/components/ContactSection.tsx` and `src/components/HeroSection.tsx`.
+
+The project cards on the homepage and `/projects` archive use the same project list. Both routes also share the site header and footer. The Vercel rewrite keeps `/projects` available when opened directly or refreshed.
 
 ## Contact Form Note
 
@@ -69,10 +72,12 @@ public/
   videos/                 Hero banner image
 src/
   assets/                 Portfolio images and other assets
-  components/             Page sections and reusable components
-  App.tsx                 Main page composition
+  components/             Page sections, archive page, and shared header/footer
+  data/projects.ts        Shared project content
+  App.tsx                 Home and project archive routes
   main.tsx                Application entry point
 index.html                HTML document
 package.json              Dependencies and scripts
 vite.config.ts            Vite configuration
+vercel.json               SPA route rewrite for Vercel
 ```
