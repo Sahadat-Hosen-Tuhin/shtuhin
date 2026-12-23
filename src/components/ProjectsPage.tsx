@@ -1,15 +1,21 @@
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { projects } from '../data/projects';
 import { SiteFooter } from './SiteFooter';
 import { SiteHeader } from './SiteHeader';
+import { CustomCursor } from './CustomCursor';
 
-export const ProjectsPage = () => (
-  <>
-    <main className="relative min-h-screen overflow-hidden bg-black px-5 pb-16 pt-5 text-[#E8DFD8] selection:bg-[#cbb59d] selection:text-black sm:px-12 sm:pt-6 lg:px-16">
+export const ProjectsPage = () => {
+  const [isHovered, setIsHovered] = useState(false);
+
+  return (
+    <>
+      <main className="relative min-h-screen cursor-none overflow-hidden bg-black px-5 pb-16 pt-5 text-[#E8DFD8] selection:bg-[#cbb59d] selection:text-black sm:px-12 sm:pt-6 lg:px-16">
+        <CustomCursor isHovered={isHovered} />
       <div className="pointer-events-none absolute left-1/4 top-40 h-[30rem] w-[30rem] rounded-full bg-[#D4AF37]/[0.04] blur-[160px]" />
       <div className="pointer-events-none absolute bottom-20 right-0 h-[28rem] w-[28rem] rounded-full bg-[#8C6D4F]/[0.06] blur-[150px]" />
       <div className="relative z-10">
-        <SiteHeader />
+        <SiteHeader onHoverChange={setIsHovered} />
       </div>
       <motion.div
         initial={{ opacity: 0, y: 20 }}
@@ -135,7 +141,8 @@ export const ProjectsPage = () => (
           </motion.article>
         ))}
       </div>
-    </main>
-    <SiteFooter />
-  </>
-);
+      </main>
+      <SiteFooter />
+    </>
+  );
+};
