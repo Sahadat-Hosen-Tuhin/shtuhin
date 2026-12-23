@@ -3,9 +3,9 @@ import { Link } from 'react-router-dom';
 const currentYear = new Date().getFullYear();
 
 export const SiteFooter = () => (
-  <footer className="relative w-full bg-black px-6 pb-16 font-sans text-[#E8DFD8] selection:bg-[#cbb59d] selection:text-black sm:px-12 lg:px-20">
+  <footer className="relative w-full bg-black px-6 pb-16 pt-16 font-sans text-[#E8DFD8] selection:bg-[#cbb59d] selection:text-black sm:px-12 lg:px-20">
     <div className="relative z-10 mx-auto w-full max-w-7xl">
-      <div className="mt-16 border-t border-[#8C6D4F]/25 pt-8">
+      <div className="border-t border-[#8C6D4F]/25 pt-8">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-[1fr_auto] md:items-center">
           <div className="text-center md:text-left">
             <Link
